@@ -6,6 +6,6 @@ Something else
 
 ![imgbot](imgbot.png)
 
-Here are the stickers
+Here are the stickers:
 
-![stickers](stickers.png)
+![stickers](stickers.jpg)
