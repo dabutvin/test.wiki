@@ -5,3 +5,7 @@ Welcome to the test wiki!
 Something else
 
 ![imgbot](imgbot.png)
+
+Here are the stickers
+
+![stickers](stickers.png)
